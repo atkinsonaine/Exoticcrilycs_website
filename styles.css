@@ -138,6 +138,26 @@ nav {
 .pill.light { background: var(--cream); color: var(--ink); border-color: var(--cream); }
 .pill:hover, .pill.light:hover { background: var(--pink); color: var(--ink); border-color: var(--pink); }
 
+.square-booking {
+  display: inline-block;
+  height: 40px;
+  padding: 0 28px;
+  border: none;
+  border-radius: 32px;
+  background-color: #050e1a;
+  color: white;
+  cursor: pointer;
+  font-family: "Square Market", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 38px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.square-booking:hover { background-color: #202c3a; }
+
 .hero { background: #19161d; color: var(--white); }
 
 /* The rainbow glow sits behind the zebra print. */
