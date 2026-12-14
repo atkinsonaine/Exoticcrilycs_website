@@ -17,19 +17,63 @@
       <div class="nav-links" id="site-navigation-links">
         <a href="index.html#gallery">Gallery</a>
         <a href="services.html">Services</a>
-        <a href="https://app.squareup.com/appointments/book/yezspftu1fz7vq/LF2HJHSK0NRC6/start" target="_top" rel="nofollow">Book now</a>
+        <a href="booking.html" aria-current="page">Book now</a>
         <a href="about.html">Meet the tech</a>
       </div>
-      <a class="pill small" href="https://app.squareup.com/appointments/book/yezspftu1fz7vq/LF2HJHSK0NRC6/start" target="_top" rel="nofollow">Book a set <span aria-hidden="true">↗</span></a>
+      <a class="pill small" href="#appointment-request">Book a set <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
   <main>
-    <section class="booking section">
-      <div class="wrap">
-        <p class="kicker">Appointments</p>
-        <h1 class="page-title">Make it a nail date.</h1>
-        <p class="lede">Choose a service and appointment time through our booking page.</p>
-        <a class="square-booking" target="_top" href="https://app.squareup.com/appointments/book/yezspftu1fz7vq/LF2HJHSK0NRC6/start" rel="nofollow">Book now</a>
+    <section class="booking section" id="appointment-request" aria-labelledby="booking-title">
+      <div class="wrap booking-request">
+        <div class="booking-intro">
+          <p class="kicker">Exoticrilycs_ appointments</p>
+          <h1 id="booking-title" class="page-title">Request a nail appointment.</h1>
+          <p class="lede">Tell me what you’d like and when you’re free. I’ll email you to confirm your appointment and share the location privately.</p>
+          <p class="booking-note">No card needed. Pay at your appointment.</p>
+        </div>
+        <form class="panel request-form" name="appointment-request" method="POST"
+              action="request-sent.html" data-netlify="true" netlify-honeypot="bot-field">
+          <p hidden><label>Leave this blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="form-name" value="appointment-request">
+          <input type="hidden" name="subject" value="New Exoticrilycs_ appointment request">
+          <div class="request-fields">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" autocomplete="name" maxlength="80" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="160" required>
+            </div>
+            <div class="request-wide">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="">Choose a service</option>
+                <option value="Milky Gel Mani">Milky Gel Mani</option>
+                <option value="Glossy Gel Mani">Glossy Gel Mani</option>
+                <option value="Zebra Chrome Set">Zebra Chrome Set</option>
+                <option value="Custom Acrylic Full Set">Custom Acrylic Full Set</option>
+                <option value="Custom Gel Extensions">Custom Gel Extensions</option>
+                <option value="Help choosing">I’d like help choosing</option>
+              </select>
+            </div>
+            <div>
+              <label for="preferred-date">Preferred date</label>
+              <input id="preferred-date" name="preferred-date" type="date" required>
+            </div>
+            <div>
+              <label for="preferred-time">Preferred time (optional)</label>
+              <input id="preferred-time" name="preferred-time" type="time">
+            </div>
+            <div class="request-wide">
+              <label for="notes">Nail ideas or questions (optional)</label>
+              <textarea id="notes" name="notes" rows="3" maxlength="600"
+                        placeholder="Shape, length, colors, or anything you’d like me to know"></textarea>
+            </div>
+          </div>
+          <button class="pill" type="submit">Send appointment request ↗</button>
+        </form>
       </div>
     </section>
   </main>

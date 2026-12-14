@@ -97,3 +97,25 @@ if (gallery && galleryControls && galleryPrevious && galleryNext && galleryCount
 
   showSlide(currentSlide);
 }
+
+const service = find("service");
+if (service) {
+  const requestedService = new URLSearchParams(window.location.search).get("service");
+  if (requestedService && Array.from(service.options).some((option) => option.value === requestedService)) {
+    service.value = requestedService;
+  }
+}
+
+const preferredDate = find("preferred-date");
+if (preferredDate) {
+  function setEarliestDate() {
+    const today = new Date();
+    const year = today.getFullYear();
+    const month = String(today.getMonth() + 1).padStart(2, "0");
+    const day = String(today.getDate()).padStart(2, "0");
+    preferredDate.min = `${year}-${month}-${day}`;
+  }
+
+  setEarliestDate();
+  preferredDate.addEventListener("focus", setEarliestDate);
+}
