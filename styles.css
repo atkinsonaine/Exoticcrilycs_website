@@ -93,6 +93,15 @@ nav {
 .nav-links a { text-decoration: none; }
 .nav-links a:hover { text-decoration: underline; }
 
+@media (min-width: 901px) {
+  .site-header .nav-links {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    gap: 7px clamp(5px, .8vw, 12px);
+  }
+  .site-header .nav-links a { font-size: clamp(.68rem, 1vw, .84rem); }
+}
+
 .menu-toggle {
   display: none;
   align-items: center;
@@ -488,7 +497,7 @@ footer .social-links { display: flex; align-items: center; gap: 10px; }
   .gallery { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .site-header nav { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding: 12px; }
   .site-header .logo { grid-column: 1; max-width: 100%; font-size: clamp(.85rem, 3vw, 1.25rem); line-height: 1.15; white-space: normal; }
   .site-header .menu-toggle { display: inline-flex; grid-column: 2; justify-self: end; }
