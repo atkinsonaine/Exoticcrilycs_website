@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exoticcrylics_ | Nail Art &amp; Appointments</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="logo" href="index.html">Exoticcrylics_ | Nail Art &amp; Appointments</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation-links">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <div class="nav-links" id="site-navigation-links">
+        <a href="index.html#gallery">Gallery</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html" aria-current="page">Calendar</a>
+        <a href="about.html">Meet the tech</a>
+      </div>
+      <a class="pill small" href="booking.html">Book a set <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="booking section">
+      <div class="wrap">
+        <p class="kicker">Booking calendar</p>
+        <h1 class="page-title">Make it a nail date.</h1>
+        <p class="lede">Choose a service, an open day, and a time. The calendar shows sample availability for test bookings.</p>
+        <div class="booking-grid">
+          <div class="panel">
+            <label for="service">Service</label>
+            <select id="service">
+              <option value="gel">Glossy Gel Mani · $45</option>
+              <option value="zebra">Zebra Chrome Set · $75</option>
+              <option value="extensions">Custom Gel Extensions · $95</option>
+            </select>
+            <div class="month-row">
+              <button class="arrow" type="button" id="previous" aria-label="Previous month">←</button>
+              <h2 id="month" aria-live="polite"></h2>
+              <button class="arrow" type="button" id="next" aria-label="Next month">→</button>
+            </div>
+            <div class="week" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+            <div class="days" id="days" role="group" aria-label="Dates for the displayed month"></div>
+            <p class="hint">Sample studio hours are Tuesday through Saturday, 10 a.m. to 6 p.m.</p>
+          </div>
+          <div class="panel">
+            <div id="details">
+              <h2 id="time-heading">Pick a time</h2>
+              <p class="hint" id="date-label" aria-live="polite"></p>
+              <div class="slots" id="slots" role="group" aria-labelledby="time-heading"></div>
+              <form id="form">
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" placeholder="Jamie Example" maxlength="80" required>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="jamie@example.com" maxlength="160" required>
+                <p class="summary" id="summary" aria-live="polite"></p>
+                <p class="error" id="error" role="alert" hidden></p>
+                <button class="pill" type="submit">Confirm demo booking <span aria-hidden="true">✦</span></button>
+              </form>
+            </div>
+            <div class="confirmed" id="confirmed" hidden>
+              <h2 id="confirmation-title" tabindex="-1">Demo booking complete ✦</h2>
+              <p id="receipt"></p>
+              <p>Test bookings and form details stay on this page.</p>
+              <button class="pill small" type="button" id="again">Book another demo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap"><span>Exoticcrylics_ | Nail Art &amp; Appointments</span><span>Custom nail art</span></div>
+  </footer>
+</body>
+</html>
